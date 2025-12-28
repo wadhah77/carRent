@@ -57,7 +57,7 @@ function Home() {
           <section className="text-center mt-12">
             <h2 className="text-4xl font-bold mb-4 text-gray-800">Drive Your Dream Car Today</h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Welcome to A&JRentals – your go-to car rental service offering a wide range of vehicles at unbeatable prices.
+              Welcome to CarRentals – your go-to car rental service offering a wide range of vehicles at unbeatable prices.
               Whether you're traveling for business or leisure, we’ve got the perfect ride for you.
             </p>
           </section>
@@ -89,8 +89,8 @@ function Home() {
           <p>&copy; {new Date().getFullYear()} A&JRentals. All rights reserved.</p>
           <p className="text-sm mt-2">
             Follow us on
-            <a href="https://www.instagram.com/medamjed.housseini/" className="text-blue-400 ml-1 underline hover:text-blue-600"> Instagram</a> |
-            <a href="https://www.facebook.com/medamjed.hsini/" className="text-blue-400 ml-1 underline hover:text-blue-600"> Facebook</a>
+            <a href="https://www.instagram.com/vvadhah/" className="text-blue-400 ml-1 underline hover:text-blue-600"> Instagram</a> |
+            <a href="https://www.facebook.com/wadah.benamara568" className="text-blue-400 ml-1 underline hover:text-blue-600"> Facebook</a>
           </p>
         </footer>
       </ScrollSection>

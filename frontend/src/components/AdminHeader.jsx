@@ -25,10 +25,10 @@ const AdminHeader = () => {
                     className="flex items-center gap-3"
                 >
                     <div className="w-10 h-10 bg-gradient-to-br from-purple-500 to-pink-500 rounded-lg flex items-center justify-center">
-                        <span className="text-white font-bold text-xl">A&J</span>
+                        <span className="text-white font-bold text-xl">Car</span>
                     </div>
                     <div>
-                        <h1 className="text-white font-bold text-lg">A&J Rentals</h1>
+                        <h1 className="text-white font-bold text-lg">Car Rentals</h1>
                         <p className="text-purple-300 text-xs">Admin Panel</p>
                     </div>
                 </motion.div>

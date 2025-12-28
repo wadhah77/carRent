@@ -47,7 +47,7 @@ const Login = () => {
       login(data.token, data.user);
 
       // Check if user is admin and redirect accordingly
-      if (data.user.isAdmin) {
+      if (data.user?.isAdmin=== true) {
         // Redirect admin users to admin dashboard
         navigate('/admin/dashboard', { replace: true });
       } else {
